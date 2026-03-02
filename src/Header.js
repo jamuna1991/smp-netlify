@@ -1,4 +1,4 @@
-import React, { useContext } from 'react'
+import  { useContext } from 'react'
 import { FaLaptop } from "react-icons/fa";
 import { FaTablet } from "react-icons/fa";
 import { FaMobile } from "react-icons/fa";

@@ -1,5 +1,5 @@
 import './App.css';
-import { data, Route, Routes, useNavigate } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 import Header from './Header';
 import Nav from './Nav';
 import Home from './Home';
